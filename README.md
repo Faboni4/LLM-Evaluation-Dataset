@@ -5,8 +5,8 @@ A benchmark human evaluation and pairwise preference dataset designed for **Rein
 
 * **Annotation Tool:** Label Studio
 * **Task Type:** LLM Evaluation, Rubric Scoring (1–5) & Pairwise Preference (`A`, `B`, `TIE`)
-* **Export Format:** JSON-MIN
 * **Priority Hierarchy:** `Safety` > `Accuracy` > `Instruction Following` > `Completeness` > `Clarity and Tone`
+* **Dataset Scale:** 57 evaluated prompt-response pairs
 
 ---
 
